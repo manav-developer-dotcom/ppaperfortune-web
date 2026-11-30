@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@200;300;400;500;600;700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap");
 @import "tailwindcss";
 
 :root {
@@ -14,11 +14,19 @@
   --earth-dark: #7F5836;
   --sand-stone: #E6DFD5;
   --muted-stone: #8E8880;
+
+  /* 0205 Dark-Luxury Tokens */
+  --0205-bg: #0F1110;
+  --0205-terracotta: #C87D55;
+  --0205-sage: #8A9A86;
+  --0205-ivory: #FAF9F6;
 }
 
 @theme {
   --font-serif: "Cormorant Garamond", "Didot", "Bodoni MT", "Cinzel", Georgia, serif;
-  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Cormorant Garamond", "Didot", "Bodoni MT", Georgia, serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   
   --color-ivory-light: #FDFCF9;
   --color-ivory: #FAF8F5;
@@ -37,6 +45,12 @@
   --color-earth-warm: #A87B51;
   --color-earth-dark: #7F5836;
   --color-sage-earth: #6B705C;
+
+  /* 0205 Dark-Luxury Tokens */
+  --color-0205-bg: #0F1110;
+  --color-0205-terracotta: #C87D55;
+  --color-0205-sage: #8A9A86;
+  --color-0205-ivory: #FAF9F6;
 }
 
 html {
@@ -67,6 +81,17 @@ body {
 .font-modern {
   font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 }
+
+/* 0205 Typography Utilities */
+.font-display {
+  font-family: "Cormorant Garamond", "Didot", "Bodoni MT", Georgia, serif;
+  letter-spacing: -0.015em;
+}
+
+.font-body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
 
 /* Subtle image zoom transition */
 .editorial-img-zoom {

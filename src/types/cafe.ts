@@ -59,3 +59,40 @@ export interface LocationDetail {
   };
 }
 
+export interface BrandThemeColors {
+  background: string;
+  terracotta: string;
+  sage: string;
+  ivory: string;
+}
+
+export interface BrandTypography {
+  display: string;
+  body: string;
+}
+
+export interface BrandConfig0205 {
+  name: string;
+  tagline: string;
+  descriptor: string;
+  logo: {
+    src: string;
+    alt: string;
+  };
+  palette: BrandThemeColors;
+  typography: BrandTypography;
+  contact: {
+    addressPlaceholder: string;
+    hoursPlaceholder: string;
+    whatsappPlaceholder: string;
+    phonePlaceholder: string;
+    emailPlaceholder: string;
+  };
+  navigation: {
+    label: string;
+    href: string;
+  }[];
+  manifesto: string[];
+  pillars: SalonPillar[];
+}
+
